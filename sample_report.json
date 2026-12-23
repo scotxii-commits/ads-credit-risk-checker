@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "accounts": 4,
+    "high": 1,
+    "medium": 1,
+    "low_or_minimal": 2
+  },
+  "results": [
+    {
+      "account_id": "synthetic-trusted",
+      "risk_score": 0,
+      "risk_level": "minimal",
+      "spend_ratio": 1.1,
+      "flags": [],
+      "action": "gradual_increase",
+      "current_limit": 500,
+      "recommended_limit": 750.0,
+      "note": "Review flag is not an accusation; human review recommended."
+    },
+    {
+      "account_id": "synthetic-new",
+      "risk_score": 55,
+      "risk_level": "medium",
+      "spend_ratio": 1.2,
+      "flags": [
+        "short_payment_history",
+        "identity_not_verified",
+        "business_not_verified",
+        "payment_method_changed"
+      ],
+      "action": "hold_limit_review",
+      "current_limit": 50,
+      "recommended_limit": 50,
+      "note": "Review flag is not an accusation; human review recommended."
+    },
+    {
+      "account_id": "synthetic-spike",
+      "risk_score": 73,
+      "risk_level": "high",
+      "spend_ratio": 9.0,
+      "flags": [
+        "late_payments",
+        "failed_payments",
+        "business_not_verified",
+        "extreme_spend_spike",
+        "billing_country_changed",
+        "payment_method_changed",
+        "login_country_mismatch"
+      ],
+      "action": "pause_and_review",
+      "current_limit": 900,
+      "recommended_limit": 900,
+      "note": "Review flag is not an accusation; human review recommended."
+    },
+    {
+      "account_id": "synthetic-growing",
+      "risk_score": 7,
+      "risk_level": "minimal",
+      "spend_ratio": 2.12,
+      "flags": [
+        "elevated_spend"
+      ],
+      "action": "gradual_increase",
+      "current_limit": 300,
+      "recommended_limit": 450.0,
+      "note": "Review flag is not an accusation; human review recommended."
+    }
+  ]
+}
